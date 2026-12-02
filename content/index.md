@@ -1,8 +1,9 @@
 ---
-title: Welcome to Quartz
+title: Welcome to Paul's Note Pages
 ---
 
-Welcome - Start with: [[2026 Disney]]
+Travel
+[[2026 Disney]]
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+
+[documentation](https://quartz.jzhao.xyz) for how to get started.

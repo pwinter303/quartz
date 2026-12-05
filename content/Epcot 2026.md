@@ -1,3 +1,8 @@
+---
+category: Travel
+subcategory: Travel - North America
+publish: true
+---
 Absolutely — here’s a cleaned-up, more readable Markdown version while keeping the original plans, notes, and sequencing. I’ve preserved some of the informal wording because it looks like this is meant to be a practical day plan.
 
 🎢 EPCOT Day Plan

@@ -1,0 +1,83 @@
+---
+category: Home/Cars/Boats
+subcategory: Home Maintenance & Systems
+publish: true
+---
+- National General / Policy - 2003476074
+- Claim Reporting: 888-325-1190 - there are 18 IVR prompts...  have to go through this 
+- Claim Number: 260672077
+- Description of what happened (Shared with Tyler early on):  2 to 3 blizzards - 2' to 3' of snow on the roof, 1' to 2' ice dams, backed up the melting snow, leaked in the house, Impacted Rooms:  Breakfast Room,  Downstairs Bathroom, Stairwell,  Kitchen, Dining Room Ceiling (at foot of the stairs)
+- **KEY** Not an active leak since that would be a roof shingle issue (which they would not cover). This was all a result of the ICE DAMs
+- 1-800-468-3466 (this is the "immediate assistance claims department" from 7/1 email)
+	- Option 1 (to enter claim number)
+- Tyler Smith - Insurance Adjuster - 502-357-2512
+- SOS Rescue Restoration - Steve -  978-660-4896
+- Scott Saroius (?) Roofing Contractor - gave us the name of Public Insurance Adjuster: **?????????**
+- OLD:
+	- Sedwick Repair Solution Concierge -  Chris Cordero - 904-516-2192 (he was tied to the ServPro and they didn't work out)
+- **PHONE CALLS and NOTES**
+- 2026-09-23: Herani called. Said National General will pay $4k (minus $1k for our deductible). Suzy said we would have our Public Insurance Adjuster contact them; and also shared that we don't believe $4k will cover the damage
+- 2026-09-23: Woman from SOS restoration texted and said National General informed them that we'd be using a different contractor to address the issues, and said Thank You.
+- 2026-09-22: Suzy called Herani and left a VM
+- 2026-09-18: Text from SOS restoration saying they have approval on the estimate and they are ready to move forward. Said he sent an email. Said he hasn’t been able to reach the adjuster
+- 2026-09-15: Suzy left another voicemail for Herani. We haven’t gotten any calls from National General since 8/19!
+- 2026-09-11: Suzy left voice mail for Herani
+- 2026-08-19: Voice Mail
+	- Herani: Taking over for Tyler Smith; Received estimates, would like to discuss them. 617-729-4126
+- 2026-07-29 (We): Steve - SOS Rescue Restoration
+	- Steve and Courtney (in training.. Suzy said she's his GF or Spouse) came out and took pictures of the damage. He said he'd recommend "remove and replace" but the insurance company may try and get by with "Scrape and Paint".  I asked about potential mold and if they only do "Scrape and Paint" we'd never know about it.  He said that's a gray area.. but if that happens "Do an internet search on how to push the insurance company".  He said a lot depends on the adjuster... he works with "Alicia" at National General and said she's great. Guy is a big Disney fan (has DVC)
+- 2026-07-28 (Tu): Steve - SOS Rescue Restoration
+	- Nice guy... They will come tomorrow at 12:30pm
+- 2026-07-28 (Tu): Tyler
+	- Tyler left a message saying ServPro will do the work/assessment
+	- I returned her call and left a VM saying I spoke to ServPro on 7/17 and they said they weren't the right firm for the job
+	- Exchanged text:  Tyler texted saying since ServPro didn't find any moisture, she is going to get an estimate from them;  I replied saying I spoke to them on 7/17 and they said they are not the right firm for the job.  Tyler replied that she would get a new assignment.
+- 2026-07-27 (Mo): Tyler
+	- Left her voicemail;  Spoke to ServPro - they aren't the right firm since there isn't active water, since the leak was a couple months ago;  Left text for Chris Cordero asking if he would arrange for another firm; no reply... Asked Tyler if we could connect to figure out next steps
+- 2026-07-20 (Mo): Chris Cordero
+	- Text Chris letting him know ServPro said they aren't the right firm; and asked if he would line up another firm to do the assessment; or whether I need to go back to National General;  Never heard back from him
+- 2026-07-17 (Fr): ServePro
+	- ServePro Julie - 401-743-1211 ( Voice Mail and then call below)
+	- Julie Call: She ServePro/ServicePro is used in cases where there is active water/wetness and since our issue happened in February and isn't still wet, they aren't the right firm. She said we should be working with a contractor.  She is going to "add a note".  Not sure if this will go back to Sedgwick Repair or someone else. She said "they" should be able to provide contractor recommendations
+- 2026-07-16 (Th):
+	- Voicemail from Chelsea with Sedgwick Repair Solutions - they will assign contractor - Serve Pro - Keep a lookout for their call.  Also, Chris Cordero is our Sedgwick Repair Solutions CONCIERGE - 904-516-2192
+	- Voicemail from ServePro: Zach - 401-354-9345
+- 2026-07-16 (Th): Tyler Call
+	- Reason for the delay in filing the claim:  Mother in Law - memory care - shared that she passed away...
+	- Water mitigation company - will determine what needs to be replaced - will test for mold and bacteria - will even do a little demo, they can actually take care of the damage.  They will remove the ceiling, remove the insulation. Once they are done, they will recap.  Tyler will take that and come up with an estimate to put it all back together - replace insulation, sand, paint.  This company MAY be able to put it back together; but may also have to get a general contractor
+	- Tyler is an "inside adjuster"
+	- Coverage:
+		- Ice Dam is covered in the policy,  mold limit is $10k
+		- $899k coverage,  $1k deductible
+	- Next steps:  
+		- She will assign Water Mitigation Company
+		- They will come up and do tests, will have equipment, will put "cavity hole" and will use tool to detect moisture
+		- Company will contact me to schedule appointment
+- 2026-07-15 (Wed): Tyler Call
+	- We didn't connect - I had said Noon ET; but she's in a different time zone
+- 2026-07-13 (Mon): I called Tyler
+	- Noon: Left message w/ claim # and my phone #
+	- We traded voicemails on Monday and Tuesday
+- 2026-07-10 (Fri): Got Text/Voicemail from Tyler
+- 2026-07-09 call:
+	- For security, provide 1) Claim #        2) Date of Claim 2/23/26         3) Address of house
+	- He said an adjuster had not been assigned because of a "system glitch".  He corrected all the data so it should be assigned an adjuster in 48hr to 72hrs 
+- 2026-07-01: eMail to pwinter303@yahoo.com
+	- Thank you for your claims submission. Your representative will be contacting you by the end of the next business day regarding your claim.
+	-  Claim Number: 260672077  
+	-  Policy Number: 2003476074  
+	- For immediate assistance, please contact the claims department at 1-800-468-3466.
+- 2026-07-01 Call: 
+	- Spoke to: Cynthia, Slow System
+	- Damage from Ice Dams over the Winter
+	- Date: Feb 23rd, 2026 - used this as the date it occurred.... think there were blizzards then... used default time
+	- Questions/Answers:  
+		- Description of what happened:  2 to 3 blizzards - 2' to 3' of snow on the roof, 1' to 2' ice dams, backed up the melting snow, leaked in the house, Impacted Rooms:  Breakfast Room,  Downstairs Bathroom, Stairwell,  Kitchen, Dining Room Ceiling (at foot of the stairs)
+		- Emergency service contacted? No
+		- No injuries
+		- Active Water Leak: No
+		- Mitigation Services:  They try and find a company to do clean up and repairs - I said we don't need clean up; but would need someone to do the repairs..  OR I GUESS WE COULD FIND SOMEONE....
+	- Gave my cell & email for contact
+	- License Adjusters will contact us
+	- Her connection went silent 2x or 3x during the call for a couple minutes at a time... and finally the call dropped.  When I click on the link below I can see that the Claim was Submitted; and is in an OPEN status,  Call back in a day or two to make sure they have all their information
+	- [MyClaim360 - Insurance Claim](https://myclaimcenter.myclaim360.com/myClaims360/bridge/e0208e41-4a67-43d4-bcf1-190f3b3ce8a9)

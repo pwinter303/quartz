@@ -1,0 +1,48 @@
+---
+category: Home/Cars/Boats
+subcategory: Home Maintenance & Systems
+publish: true
+---
+### Roof Repair/Replacement Notes from 11/12/2026 Walkthrough with Scott
+- Velux Skylight Replacement
+	- Kitchen Skylight - Replace with model that has Solar powered shade, It will have the ability to open to outside with remote, it'll have a screen to keep the bugs out
+	- Stairwell Skylight - Replace with model that has Solar powered shade.  It will not have the ability to open
+- Roof over garage/family room
+	- South side will be replaced
+	- North side won't be replaced but it will be power washed to get rid of the moss
+	- Ridge vent/cap will be replaced
+- Roof over Kitchen and Family Room
+	- rubber on the lower/flat sections
+	- Asphalt on the upper sections
+- Cedar Siding
+	- Side of the house above the kitchen - all the shingles will be replaced
+	- Side of the house above the breakfast room/nook - shingles up to the bottom of the sills will be replaced
+	- This allows the rubber to be extended up the side of the house
+- Main Roof
+	- Rubber will be replaced
+	- Rubber will extend over the ride vent so wind can't force water into the ridge vent
+	- Ridge cap will be replaced
+- Vent
+	- The spinning vent will be replaced with a brown or black vent
+- Vent pipes
+	- Flashing around them will be replaced
+- Bathroom vents
+	- vents will be installed in both bathrooms, ideally they will vent out the soffit since a roof vent would likely get covered with snow
+- Plywood
+	- Any rotted plywood will be replaced
+- Corner Boards
+	- On the roof above Kitchen/Breakfast nook - replace with PVC
+- Trim Board
+	- On the roof above the family room (Southern side) trim board (along the roof line) will be replaced
+- Chimneys Main Roof
+	- Repoint two chimneys on the main roof
+	- Replace chimney caps with larger ones that cover the entire chimney
+- Chimney Family Room Roof
+	- Not included
+	- We should wirebrush off the moss/build-up and seal it - What type of sealer?
+	- Add bigger chimney cap - Make/Model recommendation?
+- Credit Card
+	- We'll pay for materials/items with credit card when possible 
+- Dumpster
+	- Arriving Monday or Tuesday, need to move the Acura
+	- OK to put Windsurfers (Fiberglass) in it?

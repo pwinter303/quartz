@@ -5,6 +5,8 @@ category: Entertainment
 subcategory: Food, Wine, Beer & Recipes
 publish: true
 ---
+[[Weekly Chatgpt Recipes]]
+
 ## Italy Recipes
 
 ## Smoker Recipes
@@ -520,6 +522,7 @@ publish: true
 ## Bread Sourdough
 
 - [Discard Crackers](https://healthline-store.com/sourdough-discard-crackers/?fbclid=IwZXh0bgNhZW0CMTEAAR22AUG5AzuTxjQ8i1Jl7K-bP7IAMHeZAO0m0Fda0mTucdDj3ErUjTNEzcU_aem_ERjvS8VIAmOWd486DmtQ7Q). \-\-\-- 2024-10: Made it\... this is great
+- 2026-12-06: New Approach: Same recipe; Night before: Feed starter and leave it on the counter, mix, autolyze 1h, 6 stretch and fold - 30 min each, 2 hours bulk fermentation (same bowl), spread out to rectangle, fold over 1/3 and 1/3, then roll it, then shape, refrigerate 12-24 hours, score and bake.  I think after doing the rectangle/folding, others say let it sit for 20-40 minutes and repeat the step. Bread came out perfect... almost too round/tall
 - 2026-01: Starter had been sitting in the fridge for 3 - 4 weeks with no feeding. Removed at 8am and fed it. By 5pm it was flowing out of the mason jar. Mixed, did stretch and fold 7x. Put in cylindrical container at 9pm. The next morning 8am, it was rising above the top of the cylinder! (assume this was over proofed). Turned the dough out, and shaped it. Let rest for 80 minutes and then baked it. It came out fine.
 - 2025-12: New method that worked well.. Remove starter at noon or 1pm, add 115g of Water and Flour (I typically have 30g or so sitting in the fridge), by 5:30pm starter should be nearly flowing over the top of the bell jar, Make the dough at 6pm, Sit for 45 Min, S&F 6x\... which should be right around 10pm\... Drop it in the cylinder and let it sit on the counter overnight (it was around 63 or so downstairs). 8am the next morning it should be at the 1,500ml mark or slightly above\... Turn it out on to floured counter/mat, do final form\... 10am start oven, 10:30 or so\... score and cook
 - 2024-12: Same as below. 8AM Mix, By 10pm still hadn't risen so put it in the fridge overnight. 9AM Removed from Fridge, Noon it had risen to 1.5L, Turned out, Shaped, Back in the Fridge

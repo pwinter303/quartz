@@ -22,14 +22,15 @@ publish: true
 - 2011 - Kitty - Cone Vacuum (she wants one), new Stephen King book - 11/22/1963
 
 ## Me
-
+- Danish Whisk - Sourdough
+- Bannetons - Sourdough
+- Osprey Carry On(?)
 - RC Airplane [[Radio Controlled]]
-- [Kershaw Chive 1600 2nd](https://www.ebay.com/itm/256498755986?_skw=kershaw+chive+1600&itmmeta=01J9YAZSWGWS74SETCT10SMZAX&hash=item3bb8846992%3Ag%3AjusAAOSwFYNmNNbg&itmprp=enc%3AAQAJAAAA8HoV3kP08IDx%2BKZ9MfhVJKmh2lNadbYRGke3B56ooPc9axnDUJQukGpJYixD5OoM6NtmJXNik2%2Fq7ICL%2Fm2k1T22JFFB2qHIMOSZrG0KYrN7oLiBmopbFQpld0d4gwNKNNdTqkh%2BCgPMc5KrKDSDQd2gnG4qLdsSOmO2%2B%2FIIZFuz%2BImqirxZ89kSZ0Y5f8kM4QkmUI6WtN2JMUNqyGYJzH8htiIAz2Xa8uYufXxj0u6nX0ea3jCNmetAJ5p79%2F32nenyk543YRgdyLAzd6elFNUj8yExQcqQytMXpbkEjutKmv4L36N4Bmq9wV7gPcZapA%3D%3D%7Ctkp%3ABFBMsp7_ys9k&LH_ItemCondition=3) or drone
+- [Kershaw Chive 1600 2nd](https://www.ebay.com/itm/256498755986?_skw=kershaw+chive+1600&itmmeta=01J9YAZSWGWS74SETCT10SMZAX&hash=item3bb8846992%3Ag%3AjusAAOSwFYNmNNbg&itmprp=enc%3AAQAJAAAA8HoV3kP08IDx%2BKZ9MfhVJKmh2lNadbYRGke3B56ooPc9axnDUJQukGpJYixD5OoM6NtmJXNik2%2Fq7ICL%2Fm2k1T22JFFB2qHIMOSZrG0KYrN7oLiBmopbFQpld0d4gwNKNNdTqkh%2BCgPMc5KrKDSDQd2gnG4qLdsSOmO2%2B%2FIIZFuz%2BImqirxZ89kSZ0Y5f8kM4QkmUI6WtN2JMUNqyGYJzH8htiIAz2Xa8uYufXxj0u6nX0ea3jCNmetAJ5p79%2F32nenyk543YRgdyLAzd6elFNUj8yExQcqQytMXpbkEjutKmv4L36N4Bmq9wV7gPcZapA%3D%3D%7Ctkp%3ABFBMsp7_ys9k&LH_ItemCondition=3) 
+- Drone
 - Fireback\... [Local](https://firescreenexpert.com/FireBacks/FireBacks.html)
 - [Fireplace Grate](https://www.gratewalloffire.com/)
 - Biking stuff: Gloves, Jerseys, Shorts, Socks
-- Osprey Packing Cubes
-- Osprey Carry On(?)
 - Monopod for camera
 - Anything: Icebreaker, Arcteryx, Patagonia,
 - Camera Lens: tilt lens, 

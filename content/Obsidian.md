@@ -22,6 +22,10 @@ brew install --cask obsidian
 - Editing Toolbar: Adds automatic text toolbar
 - Clean AI Paste: Removes extra lines in paste, cleans up formatting. just installed 2026-07
 
+### Rebuilding Index Page: 
+- Instead of manually having to update the index.md page - I used Gemini/Kiro to create a script to build the page based on the categories and subcategories
+- run the script via this command in terminal (must have node installed - use MacBookPro 2021): node /Users/paulwinter/Documents/PaulsNotesVault/scripts/build-index.js
+
 
 ### Backups
 - [[backup-changes-recap]] - describes the setup of backups on S3/AWS for Obsidian (and the EC2 data)
